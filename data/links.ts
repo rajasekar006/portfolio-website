@@ -3,6 +3,7 @@ export const LINKS = {
   demo: "",
   resume: "/resume.pdf",
   leedcode:"https://leetcode.com/u/m_raja_sekar/",
+  instagram:"",
   linkedin: "https://www.linkedin.com/in/raja-sekar-m",
   email: "sekarmraja35@gmail .com",
   

@@ -28,7 +28,6 @@ const links = [
   { key: "github" as const, href: LINKS.github, label: "GitHub" },
   { key: "linkedin" as const, href: LINKS.linkedin, label: "LinkedIn" },
   { key: "email" as const, href: LINKS.email, label: "Email" },
-  { key: "instagram" as const, href: LINKS.instagram, label: "Instagram" },
 ];
 
 interface Props {
